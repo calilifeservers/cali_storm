@@ -1,9 +1,8 @@
-
 # Advanced Weather Changing System for FiveM
 More immersion for when you want to simulate storm for server restarts.
 
 # Download
-https://github.com/calilife
+https://github.com/calilifeservers/cali_storm
 
 # Features
 The Advanced Weather Changing System includes the following features:
